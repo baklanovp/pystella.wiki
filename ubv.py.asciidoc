@@ -1,5 +1,4 @@
- % ubv.py -h                                                                                                                                                                                                0:10:29
-Usage:
+ ## ubv.py -h                                                                                                                                                                                                Usage:
   ubv.py [params]
   -b <bands:shift>: string, default: U-B-V-R-I, for example U-B-V-R-I-u-g-i-r-z-UVW1-UVW2.
      shift: to move lc along y-axe (minus is '_', for example -b R:2-V-I:_4-B:5 
